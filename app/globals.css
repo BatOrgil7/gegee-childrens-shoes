@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 255 249 245;
+  --foreground: 26 26 46;
+  --primary: 255 107 53;
+  --secondary: 255 217 61;
+  --accent: 107 203 119;
+  --muted: 255 241 230;
+  --ink: 26 26 46;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: rgb(var(--foreground));
+  background:
+    radial-gradient(circle at 10% 10%, rgba(255, 217, 61, 0.28), transparent 22%),
+    radial-gradient(circle at 90% 0%, rgba(107, 203, 119, 0.16), transparent 20%),
+    linear-gradient(180deg, #fffaf6 0%, #fff6ef 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(255, 107, 53, 0.22);
+  color: rgb(var(--ink));
+}
+
+@layer components {
+  .page-shell {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .playful-card {
+    @apply rounded-[28px] border border-white/70 bg-white/90 shadow-card backdrop-blur;
+  }
+
+  .glass-panel {
+    @apply rounded-[24px] border border-white/60 bg-white/75 shadow-soft backdrop-blur;
+  }
+
+  .section-heading {
+    @apply font-heading text-3xl font-extrabold tracking-tight text-ink sm:text-4xl;
+  }
+
+  .subtle-kicker {
+    @apply text-sm font-semibold uppercase tracking-[0.24em] text-primary/80;
+  }
+
+  .dot-grid {
+    background-image:
+      radial-gradient(circle, rgba(26, 26, 46, 0.06) 1px, transparent 1px);
+    background-size: 14px 14px;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}

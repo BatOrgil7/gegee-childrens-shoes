@@ -1,0 +1,92 @@
+{
+  "nav": {
+    "shop": "Shop",
+    "about": "About",
+    "sizeGuide": "Size Guide",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "account": "Account",
+    "admin": "Admin"
+  },
+  "common": {
+    "shopNow": "Shop Now",
+    "newArrivals": "New Arrivals",
+    "bestSellers": "Best Sellers",
+    "addToCart": "Add to Cart",
+    "wishlist": "Wishlist",
+    "continueShopping": "Continue Shopping",
+    "proceedToCheckout": "Proceed to Checkout",
+    "loading": "Loading...",
+    "openDaily": "Open daily",
+    "save": "Save",
+    "cancel": "Cancel",
+    "viewAll": "View all"
+  },
+  "hero": {
+    "eyebrow": "Ulaanbaatar's playful shoe corner",
+    "summary": "Bright, comfy shoes for babies, toddlers, kids and youth from the brands parents already trust."
+  },
+  "home": {
+    "quickShop": "Shop by age",
+    "brands": "Favorite brands",
+    "facebookTitle": "Follow us on Facebook",
+    "facebookBody": "See fresh arrivals, size updates, and daily in-store highlights from UB MART.",
+    "newsletterTitle": "Get offers by SMS",
+    "newsletterBody": "Mongolian parents often shop on the go, so we made phone-first updates easy."
+  },
+  "shop": {
+    "title": "Find the right fit",
+    "filters": "Filters",
+    "sort": "Sort by",
+    "newest": "Newest",
+    "priceAsc": "Price ↑",
+    "priceDesc": "Price ↓",
+    "bestSelling": "Best Selling",
+    "loadMore": "Load more"
+  },
+  "product": {
+    "sizeChart": "EU / US size chart",
+    "description": "Description",
+    "sizeGuide": "Size Guide",
+    "care": "Care Instructions",
+    "shipping": "Shipping Info",
+    "related": "You May Also Like",
+    "reviews": "Customer Reviews",
+    "leaveReview": "Leave a Review",
+    "outOfStock": "Out of stock"
+  },
+  "cart": {
+    "title": "Your cart",
+    "empty": "Your cart is waiting for little footsteps."
+  },
+  "checkout": {
+    "title": "Checkout",
+    "contact": "Contact",
+    "delivery": "Delivery",
+    "payment": "Payment",
+    "summary": "Order summary",
+    "qpay": "QPay placeholder",
+    "stripe": "Stripe Checkout",
+    "cod": "Cash on delivery",
+    "placeOrder": "Place order"
+  },
+  "account": {
+    "welcome": "Welcome back",
+    "signIn": "Sign in",
+    "register": "Create account",
+    "orders": "Orders",
+    "settings": "Settings",
+    "savedAddresses": "Saved addresses",
+    "recentOrders": "Recent orders"
+  },
+  "admin": {
+    "dashboard": "Admin Dashboard",
+    "products": "Products",
+    "orders": "Orders",
+    "customers": "Customers",
+    "sales": "Sales"
+  },
+  "footer": {
+    "tagline": "Brightening every child's step from UB MART."
+  }
+}
