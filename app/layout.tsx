@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Nunito } from "next/font/google";
 import { getLocale, getMessages } from "next-intl/server";
+import { Analytics } from "@vercel/analytics/next";
 
 import { Shell, ShellProviders } from "@/components/layout/shell";
 import { siteConfig } from "@/lib/constants";
@@ -71,6 +72,7 @@ export default async function RootLayout({
         <ShellProviders locale={locale} messages={messages}>
           <Shell>{children}</Shell>
         </ShellProviders>
+        <Analytics />
       </body>
     </html>
   );
